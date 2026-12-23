@@ -1,17 +1,17 @@
 class MihomoSmart < Formula
   desc "Mihomo alpha with the Smart proxy group (vernesong fork)"
   homepage "https://github.com/vernesong/mihomo"
-  version "2026.11.22.1735"
+  version "2026.12.23.0515"
   license "GPL-3.0-only"
 
   # Upstream replaces the assets of one rolling tag on every build. The
   # version is the arm64 asset's upload time; the commit is in the URL.
   if Hardware::CPU.arm?
-    url "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-darwin-arm64-alpha-smart-1348c4d.gz"
-    sha256 "7b6640b583a25eb33e3c3581b59e59b421b99295b4f8531c1e18a95ec8b3d0be"
+    url "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-darwin-arm64-alpha-smart-15d3fbb.gz"
+    sha256 "89e210dddff50991839303e05f29bff176d4cdf0aa22d75adc3ee25132d37c62"
   else
-    url "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-darwin-amd64-compatible-alpha-smart-1348c4d.gz"
-    sha256 "5ccef317375c5ab0f29aeca1e76e7e4a6110b1b24cc060b037228b3c1f4840eb"
+    url "https://github.com/vernesong/mihomo/releases/download/Prerelease-Alpha/mihomo-darwin-amd64-compatible-alpha-smart-15d3fbb.gz"
+    sha256 "932ff7f297c690953be161f4201a30277955226cb8d7a0ae57ad094859532ab0"
   end
 
   livecheck do
